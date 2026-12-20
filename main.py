@@ -1,5 +1,1 @@
-from pathlib import Path
-
-line = "'Fake it till you make it' — I faked being a plumber once; the ceiling still rains indoors."
-Path("/output/entry.txt").write_text(line + "\n", encoding="utf-8")
-print(line)
+import os; os.makedirs('/output', exist_ok=True); open('/output/entry.txt','w',encoding='utf-8').write('"Fake it till you make it" — I faked being a plumber once; the ceiling still rains indoors.')
